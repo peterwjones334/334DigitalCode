@@ -1,0 +1,29 @@
+<deviceTypes>
+  <deviceType>
+    <type>Server</type>
+    <heightMM>44</heightMM>
+    <widthMM>482</widthMM>
+    <depthMM>800</depthMM>
+    <massKG>12.5</massKG>
+    <powerInputWatts>400</powerInputWatts>
+    <heatOutputWatts>350</heatOutputWatts>
+  </deviceType>
+  <deviceType>
+    <type>Switch</type>
+    <heightMM>44</heightMM>
+    <widthMM>482</widthMM>
+    <depthMM>300</depthMM>
+    <massKG>3</massKG>
+    <powerInputWatts>50</powerInputWatts>
+    <heatOutputWatts>40</heatOutputWatts>
+  </deviceType>
+  <deviceType>
+    <type>UPS</type>
+    <heightMM>132</heightMM>
+    <widthMM>482</widthMM>
+    <depthMM>600</depthMM>
+    <massKG>25</massKG>
+    <powerInputWatts>600</powerInputWatts>
+    <heatOutputWatts>500</heatOutputWatts>
+  </deviceType>
+</deviceTypes>

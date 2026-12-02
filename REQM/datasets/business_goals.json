@@ -1,0 +1,102 @@
+[
+  {
+    "desc": "enable customers to complete purchases efficiently",
+    "weight": 3
+  },
+  {
+    "desc": "reduce manual processing of user requests",
+    "weight": 2
+  },
+  {
+    "desc": "provide clear product information to users",
+    "weight": 2
+  },
+  {
+    "desc": "improve user retention through loyalty incentives",
+    "weight": 1
+  },
+  {
+    "desc": "simplify onboarding for new clients",
+    "weight": 2
+  },
+  {
+    "desc": "minimize service downtime to retain customer trust",
+    "weight": 3
+  },
+  {
+    "desc": "offer secure account management features",
+    "weight": 2
+  },
+  {
+    "desc": "increase operational efficiency across departments",
+    "weight": 2
+  },
+  {
+    "desc": "reduce customer support response times",
+    "weight": 2
+  },
+  {
+    "desc": "enhance mobile accessibility of services",
+    "weight": 2
+  },
+  {
+    "desc": "improve transparency in billing and invoicing",
+    "weight": 1
+  },
+  {
+    "desc": "increase digital engagement with customers",
+    "weight": 2
+  },
+  {
+    "desc": "facilitate self-service options for users",
+    "weight": 2
+  },
+  {
+    "desc": "automate recurring customer communication workflows",
+    "weight": 1
+  },
+  {
+    "desc": "expand market reach through localization",
+    "weight": 1
+  },
+  {
+    "desc": "align customer experience with brand values",
+    "weight": 2
+  },
+  {
+    "desc": "ensure compliance with financial reporting regulations",
+    "weight": 1
+  },
+  {
+    "desc": "support growth into new business verticals",
+    "weight": 1
+  },
+  {
+    "desc": "enable performance-based service delivery",
+    "weight": 2
+  },
+  {
+    "desc": "leverage data insights for strategic decision making",
+    "weight": 2
+  },
+  {
+    "desc": "standardize processes across global teams",
+    "weight": 1
+  },
+  {
+    "desc": "minimize environmental impact of operations",
+    "weight": 1
+  },
+  {
+    "desc": "enhance collaboration between internal teams",
+    "weight": 2
+  },
+  {
+    "desc": "maximize customer lifetime value",
+    "weight": 2
+  },
+  {
+    "desc": "optimize pricing and discount strategies",
+    "weight": 1
+  }
+]

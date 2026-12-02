@@ -1,0 +1,48 @@
+<rackConfiguration>
+  <device>
+    <name>Server1</name>
+    <type>Server</type>
+    <size>
+      <heightMM>44</heightMM>
+      <widthMM>482</widthMM>
+      <depthMM>800</depthMM>
+    </size>
+    <uSize>1</uSize>
+    <positionU>1</positionU>
+    <massKG>12.5</massKG>
+    <powerInputWatts>400</powerInputWatts>
+    <heatOutputWatts>350</heatOutputWatts>
+    <additionalInfo>Primary application server</additionalInfo>
+  </device>
+  <device>
+    <name>Switch1</name>
+    <type>Switch</type>
+    <size>
+      <heightMM>44</heightMM>
+      <widthMM>482</widthMM>
+      <depthMM>300</depthMM>
+    </size>
+    <uSize>1</uSize>
+    <positionU>2</positionU>
+    <massKG>3</massKG>
+    <powerInputWatts>50</powerInputWatts>
+    <heatOutputWatts>40</heatOutputWatts>
+    <additionalInfo>24-port Gigabit Ethernet switch</additionalInfo>
+  </device>
+  <device>
+    <name>UPS</name>
+    <type>UPS</type>
+    <size>
+      <heightMM>132</heightMM>
+      <widthMM>482</widthMM>
+      <depthMM>600</depthMM>
+    </size>
+    <uSize>3</uSize>
+    <positionU>3</positionU>
+    <massKG>25</massKG>
+    <powerInputWatts>600</powerInputWatts>
+    <heatOutputWatts>500</heatOutputWatts>
+    <additionalInfo>Uninterruptible power supply</additionalInfo>
+  </device>
+  <!-- Add more devices here -->
+</rackConfiguration>

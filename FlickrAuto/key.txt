@@ -1,0 +1,9 @@
+# Here's the API key and secret for your new app:
+
+AppName = tag alignment
+Key = '93136b18ab447f30ec9b57fd9e0ffde3'
+Secret = '655df7fd5fafd1d1'
+User ID: 201594991@N03
+Username: AGX334D
+Real Name: Amanda Girard
+Profile URL: https://www.flickr.com/people/201594991@N03/

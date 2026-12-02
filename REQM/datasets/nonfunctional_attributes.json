@@ -1,0 +1,98 @@
+[
+  {
+    "desc": "maintain 99.9% uptime",
+    "weight": 3
+  },
+  {
+    "desc": "respond to user actions within 200 milliseconds",
+    "weight": 3
+  },
+  {
+    "desc": "support up to 10,000 concurrent sessions",
+    "weight": 2
+  },
+  {
+    "desc": "be compliant with GDPR regulations",
+    "weight": 2
+  },
+  {
+    "desc": "encrypt all data at rest and in transit",
+    "weight": 2
+  },
+  {
+    "desc": "scale horizontally under increasing load",
+    "weight": 2
+  },
+  {
+    "desc": "recover from system failure within 5 minutes",
+    "weight": 2
+  },
+  {
+    "desc": "log all access attempts to secure endpoints",
+    "weight": 2
+  },
+  {
+    "desc": "perform scheduled backups daily",
+    "weight": 1
+  },
+  {
+    "desc": "achieve 95% test coverage across modules",
+    "weight": 1
+  },
+  {
+    "desc": "enforce 2-second maximum page load time",
+    "weight": 1
+  },
+  {
+    "desc": "support 24/7 system availability",
+    "weight": 2
+  },
+  {
+    "desc": "detect anomalies using automated alerts",
+    "weight": 1
+  },
+  {
+    "desc": "minimize memory consumption during peak usage",
+    "weight": 1
+  },
+  {
+    "desc": "prevent unauthorized access through role-based restrictions",
+    "weight": 2
+  },
+  {
+    "desc": "maintain audit trails for all administrative actions",
+    "weight": 2
+  },
+  {
+    "desc": "withstand DDoS attacks through traffic shaping",
+    "weight": 1
+  },
+  {
+    "desc": "provide multilingual support for UI components",
+    "weight": 1
+  },
+  {
+    "desc": "comply with SOC 2 Type II controls",
+    "weight": 1
+  },
+  {
+    "desc": "retain user data for up to 7 years per policy",
+    "weight": 1
+  },
+  {
+    "desc": "ensure accessibility compliance (WCAG 2.1)",
+    "weight": 2
+  },
+  {
+    "desc": "isolate user data in multi-tenant environments",
+    "weight": 1
+  },
+  {
+    "desc": "maintain service degradation within acceptable thresholds",
+    "weight": 1
+  },
+  {
+    "desc": "sync logs with a centralized SIEM system",
+    "weight": 1
+  }
+]

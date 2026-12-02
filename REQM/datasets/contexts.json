@@ -1,0 +1,86 @@
+[
+  {
+    "desc": "high traffic conditions",
+    "weight": 3
+  },
+  {
+    "desc": "payment processing",
+    "weight": 2
+  },
+  {
+    "desc": "mobile and desktop environments",
+    "weight": 2
+  },
+  {
+    "desc": "multi-tenant deployments",
+    "weight": 2
+  },
+  {
+    "desc": "scheduled maintenance windows",
+    "weight": 1
+  },
+  {
+    "desc": "low-bandwidth network scenarios",
+    "weight": 1
+  },
+  {
+    "desc": "disaster recovery mode",
+    "weight": 1
+  },
+  {
+    "desc": "cross-border data exchanges",
+    "weight": 1
+  },
+  {
+    "desc": "peak seasonal load",
+    "weight": 2
+  },
+  {
+    "desc": "internal testing environments",
+    "weight": 1
+  },
+  {
+    "desc": "remote work access",
+    "weight": 1
+  },
+  {
+    "desc": "legacy system integration",
+    "weight": 1
+  },
+  {
+    "desc": "third-party service outages",
+    "weight": 1
+  },
+  {
+    "desc": "critical security incidents",
+    "weight": 1
+  },
+  {
+    "desc": "real-time user interactions",
+    "weight": 2
+  },
+  {
+    "desc": "API-based service calls",
+    "weight": 2
+  },
+  {
+    "desc": "data migration activities",
+    "weight": 1
+  },
+  {
+    "desc": "containerized runtime environments",
+    "weight": 1
+  },
+  {
+    "desc": "compliance audit reviews",
+    "weight": 1
+  },
+  {
+    "desc": "interactive dashboard sessions",
+    "weight": 1
+  },
+  {
+    "desc": "offline access scenarios",
+    "weight": 1
+  }
+]
